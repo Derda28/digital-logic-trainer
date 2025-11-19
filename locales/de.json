@@ -1,0 +1,67 @@
+
+{
+  "header": {
+    "title": "Digitaltechnik"
+  },
+  "sidebar": {
+    "title": "Digitaltechnik"
+  },
+  "nav": {
+    "moduleTitle": "Digitaltechnik",
+    "booleanAlgebra": "Boolesche Algebra",
+    "kvMaps": "KV-Diagramme",
+    "explanation": "Erklärung",
+    "exercises": "Übungen",
+    "simulation": "Simulation"
+  },
+  "comingSoon": {
+    "title": "Kommt bald!",
+    "description": "Dieser Bereich befindet sich derzeit im Aufbau. Bitte schauen Sie später noch einmal vorbei."
+  },
+  "booleanAlgebra": {
+    "explanation": {
+      "title": "Boolesche Algebra",
+      "description": "Die Boolesche Algebra ist der Zweig der Algebra, in dem die Werte der Variablen die Wahrheitswerte wahr und falsch sind, üblicherweise mit 1 bzw. 0 bezeichnet. Sie ist grundlegend für den Entwurf digitaler Schaltungen.",
+      "lawsTitle": "Grundgesetze",
+      "laws": {
+        "identity": "<strong>Identitätsgesetz:</strong> A + 0 = A, A • 1 = A",
+        "null": "<strong>Nullgesetz:</strong> A + 1 = 1, A • 0 = 0",
+        "idempotent": "<strong>Idempotenzgesetz:</strong> A + A = A, A • A = A",
+        "inverse": "<strong>Inversionsgesetz:</strong> A + Ā = 1, A • Ā = 0",
+        "commutative": "<strong>Kommutativgesetz:</strong> A + B = B + A, A • B = B • A",
+        "associative": "<strong>Assoziativgesetz:</strong> (A + B) + C = A + (B + C), (A • B) • C = A • (B • C)",
+        "distributive": "<strong>Distributivgesetz:</strong> A • (B + C) = (A • B) + (A • C), A + (B • C) = (A + B) • (A + C)",
+        "deMorgan": "<strong>De Morgan'sche Gesetze:</strong> <span class=\"font-mono\">(A + B)&#773; = Ā • B&#773;</span>, <span class=\"font-mono\">(A • B)&#773; = Ā + B&#773;</span>"
+      }
+    },
+    "simulation": {
+      "title": "Wahrheitstabellen-Generator",
+      "description": "Geben Sie einen booleschen Ausdruck mit Großbuchstaben als Variablen ein (z. B. A, B). Verwenden Sie & oder * für AND, | oder + für OR und ! für NOT.",
+      "inputLabel": "Boolescher Ausdruck",
+      "generateButton": "Tabelle generieren",
+      "errorTitle": "Fehler",
+      "errorInvalidExpression": "Ungültiger Ausdruck. Bitte überprüfen Sie Ihre Syntax.",
+      "errorNoVariables": "Keine Variablen gefunden. Bitte verwenden Sie Großbuchstaben wie A, B, C.",
+      "errorTooManyVariables": "Zu viele Variablen (max. 8)."
+    }
+  },
+  "kvMaps": {
+    "explanation": {
+      "title": "Karnaugh-Veitch (KV) Diagramme",
+      "description": "Ein Karnaugh-Diagramm ist eine Methode zur Vereinfachung von booleschen Ausdrücken. Es ist eine gitterartige Darstellung einer Wahrheitstabelle, bei der die Zellen so angeordnet sind, dass benachbarte Zellen sich nur in einer Variablen unterscheiden. Dies ermöglicht die einfache Identifizierung von Gruppen von Einsen, die vereinfachten Termen im Endergebnis entsprechen.",
+      "howItWorksTitle": "Funktionsweise",
+      "steps": {
+        "1": "<strong>1. Gitteraufbau:</strong> Das Diagramm ist ein 2D-Gitter. Für ein 4-Variablen-Diagramm (A, B, C, D) könnten die Zeilen mit AB und die Spalten mit CD beschriftet sein.",
+        "2": "<strong>2. Gray-Code:</strong> Die Zeilen- und Spaltenindizes verwenden den Gray-Code (z. B. 00, 01, 11, 10). Dies ist entscheidend, da sich zwischen benachbarten Indizes nur ein Bit ändert, wodurch die physische Nachbarschaft der logischen Nachbarschaft entspricht.",
+        "3": "<strong>3. Minterme eintragen:</strong> Füllen Sie das Diagramm mit Einsen, die den Mintermen (wahren Ausgängen) Ihrer Funktion entsprechen.",
+        "4": "<strong>4. Gruppieren:</strong> Gruppieren Sie benachbarte Einsen in rechteckige Blöcke mit Größen, die Zweierpotenzen sind (1, 2, 4, 8, 16...). Das Diagramm ist zyklisch, d.h. der obere und untere Rand sind benachbart, ebenso wie der linke und rechte Rand.",
+        "5": "<strong>5. Vereinfachung:</strong> Jede Gruppe repräsentiert einen vereinfachten Produktterm. Identifizieren Sie, welche Variablen innerhalb der Gruppe konstant bleiben, um den Term zu bilden. Der endgültige vereinfachte Ausdruck ist die Summe (OR) all dieser Produktterme."
+      }
+    },
+    "simulation": {
+      "title": "Interaktives 4x4 KV-Diagramm",
+      "description": "Klicken Sie auf die Zellen, um deren Wert zwischen 0 und 1 umzuschalten. Die Zeilen (AB) und Spalten (CD) sind mit dem Gray-Code indiziert.",
+      "resetButton": "Gitter zurücksetzen"
+    }
+  }
+}

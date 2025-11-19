@@ -1,0 +1,67 @@
+
+{
+  "header": {
+    "title": "Digital Logic"
+  },
+  "sidebar": {
+    "title": "Digital Logic"
+  },
+  "nav": {
+    "moduleTitle": "Digital Logic",
+    "booleanAlgebra": "Boolean Algebra",
+    "kvMaps": "KV Maps",
+    "explanation": "Explanation",
+    "exercises": "Exercises",
+    "simulation": "Simulation"
+  },
+  "comingSoon": {
+    "title": "Coming Soon!",
+    "description": "This section is currently under construction. Please check back later."
+  },
+  "booleanAlgebra": {
+    "explanation": {
+      "title": "Boolean Algebra",
+      "description": "Boolean Algebra is the branch of algebra in which the values of the variables are the truth values true and false, usually denoted 1 and 0 respectively. It is fundamental in the design of digital circuits.",
+      "lawsTitle": "Basic Laws",
+      "laws": {
+        "identity": "<strong>Identity Law:</strong> A + 0 = A, A • 1 = A",
+        "null": "<strong>Null Law:</strong> A + 1 = 1, A • 0 = 0",
+        "idempotent": "<strong>Idempotent Law:</strong> A + A = A, A • A = A",
+        "inverse": "<strong>Inverse Law:</strong> A + Ā = 1, A • Ā = 0",
+        "commutative": "<strong>Commutative Law:</strong> A + B = B + A, A • B = B • A",
+        "associative": "<strong>Associative Law:</strong> (A + B) + C = A + (B + C), (A • B) • C = A • (B • C)",
+        "distributive": "<strong>Distributive Law:</strong> A • (B + C) = (A • B) + (A • C), A + (B • C) = (A + B) • (A + C)",
+        "deMorgan": "<strong>De Morgan's Law:</strong> <span class=\"font-mono\">(A + B)&#773; = Ā • B&#773;</span>, <span class=\"font-mono\">(A • B)&#773; = Ā + B&#773;</span>"
+      }
+    },
+    "simulation": {
+      "title": "Truth Table Generator",
+      "description": "Enter a boolean expression using uppercase letters as variables (e.g., A, B). Use & or * for AND, | or + for OR, and ! for NOT.",
+      "inputLabel": "Boolean Expression",
+      "generateButton": "Generate Table",
+      "errorTitle": "Error",
+      "errorInvalidExpression": "Invalid expression. Please check your syntax.",
+      "errorNoVariables": "No variables found. Please use uppercase letters like A, B, C.",
+      "errorTooManyVariables": "Too many variables (max 8)."
+    }
+  },
+  "kvMaps": {
+    "explanation": {
+      "title": "Karnaugh-Veitch (KV) Maps",
+      "description": "A Karnaugh map is a method of simplifying Boolean algebra expressions. It is a grid-like representation of a truth table, where cells are arranged so that adjacent cells differ in only one variable. This allows for easy identification of groups of 1s, which correspond to simplified terms in the final expression.",
+      "howItWorksTitle": "How it Works",
+      "steps": {
+        "1": "<strong>1. Grid Setup:</strong> The map is a 2D grid. For a 4-variable map (A, B, C, D), the rows might be labeled by AB and columns by CD.",
+        "2": "<strong>2. Gray Code:</strong> The row and column indices use Gray code (e.g., 00, 01, 11, 10). This is crucial because only one bit changes between adjacent indices, which makes physical adjacency correspond to logical adjacency.",
+        "3": "<strong>3. Plotting Minterms:</strong> Fill the map with 1s corresponding to the minterms (true outputs) of your function.",
+        "4": "<strong>4. Grouping:</strong> Group adjacent 1s into rectangular blocks of sizes that are powers of two (1, 2, 4, 8, 16...). The map wraps around, so the top and bottom edges are adjacent, as are the left and right edges.",
+        "5": "<strong>5. Simplification:</strong> Each group represents a simplified product term. Identify which variables remain constant within the group to form the term. The final simplified expression is the sum (OR) of all these product terms."
+      }
+    },
+    "simulation": {
+      "title": "Interactive 4x4 KV Map",
+      "description": "Click on the cells to toggle their value between 0 and 1. The rows (AB) and columns (CD) are indexed using Gray code.",
+      "resetButton": "Reset Grid"
+    }
+  }
+}
